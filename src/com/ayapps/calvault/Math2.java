@@ -1,4 +1,4 @@
-package com.stealth.calc;
+package com.ayapps.calvault;
 
 public class Math2 {
   private final String s; private int i;

@@ -1,5 +1,5 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.stealth.calc">
-  <application android:label="Calculator" android:icon="@drawable/icon" android:allowBackup="false"
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.ayapps.calvault">
+  <application android:label="AY CalcuVault" android:icon="@drawable/icon" android:allowBackup="false"
       android:theme="@android:style/Theme.Material.NoActionBar">
     <activity android:name=".MainActivity" android:exported="true"
         android:configChanges="orientation|screenSize|keyboardHidden">

@@ -1,4 +1,4 @@
-package com.stealth.calc;
+package com.ayapps.calvault;
 
 import android.app.*;
 import android.content.*;
